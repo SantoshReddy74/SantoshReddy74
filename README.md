@@ -1,5 +1,24 @@
 # 💫 About Me:
-## 👋 Hey, I'm Sai Santosh Reddy!<br><br>I'm a final-year Computer Science & Engineering (AI & ML) student at NRI Institute of Technology. I enjoy turning ideas into working applications, building backend systems, and integrating AI capabilities into practical software solutions.<br><br>I’m particularly interested in backend engineering and developing intelligent applications that solve real-world problems.<br><br>- 🎓 **Academic Performance:** 9.05 CGPA<br>- 💻 **Languages:** Python, Java<br>- ⚙️ **Development:** FastAPI, Flask, React, REST APIs<br>- 🗄️ **Databases:** MySQL, SQL<br>- 🧠 **AI & ML:** NumPy, Pandas, LLMs, NLP, Transformers, RAG<br>- 🔧 **Tools:** Git, GitHub, Postman, VS Code<br>- 🚀 **Projects:** CareerLink, VibeDesk, Video Streaming Platform<br>- 📧 **Get in touch:** saisantoshreddy999@gmail.com<br><br>I believe in learning through building, solving problems, and continuously improving as a software developer.
+<small>
+
+👋 Hey, I'm Sai Santosh Reddy!
+
+I'm a final-year Computer Science & Engineering (AI & ML) student at NRI Institute of Technology. I enjoy turning ideas into working applications, building backend systems, and integrating AI capabilities into practical software solutions.
+
+I’m particularly interested in backend engineering and developing intelligent applications that solve real-world problems.
+
+- 🎓 **Academic Performance:** 9.05 CGPA
+- 💻 **Languages:** Python, Java
+- ⚙️ **Development:** FastAPI, Flask, React, REST APIs
+- 🗄️ **Databases:** MySQL, SQL
+- 🧠 **AI & ML:** NumPy, Pandas, LLMs, NLP, Transformers, RAG
+- 🔧 **Tools:** Git, GitHub, Postman, VS Code
+- 🚀 **Projects:** CareerLink, VibeDesk, Video Streaming Platform
+- 📧 **Get in touch:** saisantoshreddy999@gmail.com
+
+I believe in learning through building, solving problems, and continuously improving as a software developer.
+
+</small>
 
 
 ## 🌐 Socials:
